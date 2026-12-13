@@ -1,0 +1,19 @@
+# Raw satellite data
+Raw_Data/
+
+# Large raster files
+*.tif
+*.tiff
+
+# Preprocessing
+Preprocessing/
+Preprocessing.tif
+
+# Analysis outputs
+Spectral_Index/
+Zonal_Statistic/
+
+# Temporary files
+.Rhistory
+.RData
+.Rproj.user/
