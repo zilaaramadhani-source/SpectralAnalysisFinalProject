@@ -53,7 +53,7 @@ Banyuwangi presents diverse geographical and environmental characteristics, maki
 The application of Sentinel-2 imagery provides spectral information for examining vegetation, built-up surfaces, water bodies, and other environmental characteristics across the study area.
 
 <p align="center">
-  <img src="assets/images/study-area-map.png" width="85%" alt="Study area location map of Banyuwangi, East Java" />
+  <img src="assets/image/study-area-map.png" width="85%" alt="Study area location map of Banyuwangi, East Java" />
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@ The primary dataset used in this project is Sentinel-2 Level-2A satellite imager
 ### Primary Dataset
 
 <p align="center">
-  <img src="assets/images/sentinel2-imagery.png" width="100%" alt="Sentinel-2 multispectral satellite imagery" />
+  <img src="assets/image/sentinel2-imagery.png" width="100%" alt="Sentinel-2 multispectral satellite imagery" />
 </p>
 
 <p align="center">
@@ -132,7 +132,7 @@ NDVI = \frac{B08-B04}{B08+B04}
 \]
 
 <p align="center">
-  <img src="assets/images/ndvi-map.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
+  <img src="assets/image/ndvi-map.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -148,7 +148,7 @@ NDBI = \frac{B11-B08}{B11+B08}
 \]
 
 <p align="center">
-  <img src="assets/images/ndbi-map.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
+  <img src="assets/image/ndbi-map.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -164,7 +164,7 @@ NDWI = \frac{B03-B08}{B03+B08}
 \]
 
 <p align="center">
-  <img src="assets/images/ndwi-map.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
+  <img src="assets/image/ndwi-map.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -180,7 +180,7 @@ NDCI = \frac{B05-B04}{B05+B04}
 \]
 
 <p align="center">
-  <img src="assets/images/ndci-map.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
+  <img src="assets/image/ndci-map.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
