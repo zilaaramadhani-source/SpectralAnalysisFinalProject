@@ -1,2 +1,2 @@
 # Exclude rendered WebGIS files from language statistics
-WebGIS/** linguist-generated=true
+WebGIS/** linguist-generated=true 
