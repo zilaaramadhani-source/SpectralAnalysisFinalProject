@@ -85,7 +85,7 @@ The primary dataset used in this project is Sentinel-2 Level-2A satellite imager
 ### Primary Dataset
 
 <p align="center">
-  <img src="assets/image/assets/image/hero-banyuwangi.jpg" width="100%" alt="Sentinel-2 multispectral satellite imagery" />
+  <img src="/assets/image/hero-banyuwangi.jpg" width="85%" alt="Sentinel-2 multispectral satellite imagery" />
 </p>
 
 <p align="center">
