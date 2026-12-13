@@ -33,7 +33,7 @@ Four spectral indices are implemented in this project:
 All image processing and spectral calculations are performed using **R Programming**, while the resulting geospatial information is presented through an interactive WebGIS application developed with **R Shiny and Leaflet**.
 
 <p align="center">
-  <img src="assets/images/hero-banyuwangi.png" width="100%" alt="Sentinel-2 satellite imagery of Banyuwangi study area" />
+  <img src="assets/images/hero-banyuwangi.jpg" width="100%" alt="Sentinel-2 satellite imagery of Banyuwangi study area" />
 </p>
 
 <p align="center">
