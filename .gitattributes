@@ -1,7 +1,8 @@
-# Exclude generated WebGIS output
-WebGIS/** linguist-generated=true
+# Exclude generated HTML pages
+WebGIS/*.html linguist-generated=true
 
-# Exclude rendered web files outside WebGIS
-*.html linguist-generated=true
-*.js linguist-generated=true
-*.css linguist-generated=true
+# Exclude generated map assets
+WebGIS/peta_files/** linguist-vendored=true
+
+# Exclude generated statistics assets
+WebGIS/statistik_files/** linguist-vendored=true
