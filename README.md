@@ -57,7 +57,7 @@ The application of Sentinel-2 imagery provides spectral information for examinin
 </p>
 
 <p align="center">
-  <em>Figure 2. Geographical location and spatial extent of the study area.</em>
+  <em>Figure 1. Geographical location and spatial extent of the study area.</em>
 </p>
 
 **Study Area Information**
@@ -93,11 +93,11 @@ The primary dataset used in this project is Sentinel-2 Level-2A satellite imager
 ### Primary Dataset
 
 <p align="center">
-  <img src="assets/image/sentinel2-imagery.png" width="100%" alt="Sentinel-2 multispectral satellite imagery" />
+  <img src="assets/image/assets/image/hero-banyuwangi.jpg" width="100%" alt="Sentinel-2 multispectral satellite imagery" />
 </p>
 
 <p align="center">
-  <em>Figure 3. Sentinel-2 multispectral satellite imagery used as the primary data source.</em>
+  <em>Figure 2. Sentinel-2 multispectral satellite imagery used as the primary data source.</em>
 </p>
 
 ### Supporting Data
@@ -238,3 +238,4 @@ Geomatics Engineering
 <p align="center">
   <em>Developed as part of the PEMSPA Final Project.</em>
 </p>
+Project source code: R programming language.
