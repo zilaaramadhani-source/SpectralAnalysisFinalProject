@@ -15,6 +15,20 @@
 
 ---
 
+<p align="center">
+  <a href="https://azilafaradinaramadhani.shinyapps.io/webgis_shiny_banyuwangi/" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN-WEBGIS%20APPLICATION-2E8B57?style=for-the-badge&logo=shiny&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Explore the interactive Spectral Analysis WebGIS of Banyuwangi.</em>
+</p>
+
+---
+
+---
+
 ## 01 | PROJECT OVERVIEW
 
 **Spectral Analysis — Banyuwangi** is a remote sensing and geospatial analysis project that utilizes Sentinel-2 multispectral satellite imagery to explore land surface and environmental characteristics in Banyuwangi, East Java, Indonesia.
@@ -119,12 +133,12 @@ Four spectral indices are used to examine different land surface and environment
 
 NDVI is used to examine vegetation characteristics by comparing near-infrared (NIR) and red reflectance.
 
-\[
-NDVI = \frac{B08-B04}{B08+B04}
-\]
+$$
+\mathrm{NDVI}=\frac{B08-B04}{B08+B04}
+$$
 
 <p align="center">
-  <img src="assets/image/ndvi-map.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
+  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDVI_Classification.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -135,12 +149,12 @@ NDVI = \frac{B08-B04}{B08+B04}
 
 NDBI is used to identify built-up surface characteristics through the relationship between short-wave infrared (SWIR) and near-infrared (NIR) reflectance.
 
-\[
-NDBI = \frac{B11-B08}{B11+B08}
-\]
+$$
+\mathrm{NDBI}=\frac{B11-B08}{B11+B08}
+$$
 
 <p align="center">
-  <img src="assets/image/ndbi-map.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
+  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDBI_Classification.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -151,12 +165,12 @@ NDBI = \frac{B11-B08}{B11+B08}
 
 NDWI is applied to identify and examine water-related surface characteristics.
 
-\[
-NDWI = \frac{B03-B08}{B03+B08}
-\]
+$$
+\mathrm{NDWI}=\frac{B03-B08}{B03+B08}
+$$
 
 <p align="center">
-  <img src="assets/image/ndwi-map.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
+  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDWI_Classification.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -167,12 +181,12 @@ NDWI = \frac{B03-B08}{B03+B08}
 
 NDCI is used to investigate chlorophyll-related characteristics, particularly in aquatic environments.
 
-\[
-NDCI = \frac{B05-B04}{B05+B04}
-\]
+$$
+\mathrm{NDCI}=\frac{B05-B04}{B05+B04}
+$$
 
 <p align="center">
-  <img src="assets/image/ndci-map.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
+  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDCI_Classification.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
