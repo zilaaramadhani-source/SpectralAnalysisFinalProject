@@ -1,5 +1,0 @@
-if (!requireNamespace("servr", quietly = TRUE)) install.packages("servr", repos = "https://cloud.r-project.org")
-file_index <- file.choose()
-if (basename(file_index) != "index.html") stop("Pilih index.html.")
-servr::httd(dir = dirname(file_index), port = 4321L, browser = FALSE)
-browseURL("http://127.0.0.1:4321/index.html")
