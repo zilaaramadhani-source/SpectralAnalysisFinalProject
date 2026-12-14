@@ -1,0 +1,11 @@
+name: webgis_shiny_banyuwangi
+title:
+username: azilafaradinaramadhani
+account: azilafaradinaramadhani
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18641750
+appGuid:
+bundleId: 12946461
+url: https://azilafaradinaramadhani.shinyapps.io/webgis_shiny_banyuwangi/
+version: 1
