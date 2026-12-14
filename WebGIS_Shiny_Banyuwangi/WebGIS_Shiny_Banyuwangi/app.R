@@ -308,7 +308,7 @@ ui <- dashboardPage(
                      value = folder_awal, width = "100%"),
           actionButton("muat_data", "Muat / muat ulang data", icon = icon("folder-open")),
           hr(), verbatimTextOutput("status_proyek"),
-          p("Gunakan alamat folder dengan garis miring /, misalnya C:/RenzoFolder/Proyek/TUBES_UAS."),
+          p("Gunakan alamat folder dengan garis miring /, misalnya C:/GEOMATICS ENGINEERING/SEM 5/PEMSPA/PAK NEO/TUBES UAS."),
           p("Aplikasi memakai file raster dan CSV hasil pengolahan yang sudah ada. Untuk pemakaian normal, OLAH_ULANG tetap FALSE."))),
         fluidRow(box(title = "File yang digunakan", width = 12, DT::DTOutput("daftar_file")))
       )
