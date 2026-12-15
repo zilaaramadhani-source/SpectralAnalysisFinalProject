@@ -222,6 +222,7 @@ The external dataset repository provides access to the satellite imagery and oth
 ## 07 | AUTHOR
 
 **Azila Ramadhani**
+**Renzo Buala Harefa**
 
 Geomatics Engineering
 
