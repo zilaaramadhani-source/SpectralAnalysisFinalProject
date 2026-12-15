@@ -59,7 +59,7 @@ Banyuwangi presents diverse geographical and environmental characteristics, maki
 The application of Sentinel-2 imagery provides spectral information for examining vegetation, built-up surfaces, water bodies, and other environmental characteristics across the study area.
 
 <p align="center">
-  <img src="assets/image/study-area-map.png" width="85%" alt="Study area location map of Banyuwangi, East Java" />
+  <img src="Figure/Screenshot 2026-12-15 095011.png" width="85%" alt="Study area location map of Banyuwangi, East Java" />
 </p>
 
 <p align="center">
