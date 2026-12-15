@@ -231,13 +231,15 @@ The statistical parameters include:
 
 
 ---
-
 ## 07 | AUTHOR
 
-**Azila Ramadhani**
-**Renzo Buala Harefa**
-
-Geomatics Engineering
+<p align="Left">
+  <strong>Azila Ramadhani</strong><br>
+  <strong>Renzo Buala Harefa</strong>
+  <br><br>
+  Geomatics Engineering
+</p>
+---
 
 **Project Information**
 
