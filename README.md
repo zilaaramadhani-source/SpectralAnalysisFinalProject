@@ -138,7 +138,7 @@ $$
 $$
 
 <p align="center">
-  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDVI_Classification.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
+  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Figure\NDVI.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
