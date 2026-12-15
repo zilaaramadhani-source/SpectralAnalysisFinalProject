@@ -138,7 +138,7 @@ $$
 $$
 
 <p align="center">
-  <img src="WebGIS_Shiny_Banyuwangi/WebGIS_Shiny_Banyuwangi/Figure/NDVI.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
+  <img src="Figure/NDVI.png" width="85%" alt="NDVI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -154,7 +154,7 @@ $$
 $$
 
 <p align="center">
-  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDBI_Classification.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
+  <img src="Figure/NDBI.png" width="85%" alt="NDBI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -170,7 +170,7 @@ $$
 $$
 
 <p align="center">
-  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDWI_Classification.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
+  <img src="Figure/NDWI.png" width="85%" alt="NDWI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
@@ -186,12 +186,14 @@ $$
 $$
 
 <p align="center">
-  <img src="WebGIS_Shiny_Banyuwangi\WebGIS_Shiny_Banyuwangi\Peta_Klasifikasi\NDCI_Classification.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
+  <img src="Figure/NDCI.png" width="85%" alt="NDCI spectral index map of Banyuwangi" />
 </p>
 
 <p align="center">
   <em>Figure 7. NDCI spatial distribution across the study area.</em>
 </p>
+
+---
 
 ### Sentinel-2 Spectral Band Reference
 
@@ -206,16 +208,27 @@ $$
 *Note: The NDWI formula presented uses the McFeeters approach. NDCI uses the B05/B04 band combination. Band selection and raster resolution should be consistent with the actual processing implementation.*
 
 ---
+## 06 | ZONAL STATISTICS ANALYSIS
 
-## 06 | DATA AVAILABILITY
+Zonal statistics is performed to summarize the spectral index values within each administrative district in Banyuwangi Regency. This analysis provides statistical information on the spatial characteristics of each district based on the calculated spectral indices.
 
-Due to the substantial storage requirements of satellite imagery and raster processing outputs, large datasets are maintained separately from this GitHub repository.
+The statistical parameters include:
 
-This repository primarily contains the source code, supporting scripts, and project documentation.
+- **Mean:** Average spectral index value within each district.
+- **Minimum:** Lowest spectral index value within each district.
+- **Maximum:** Highest spectral index value within each district.
+- **Median:** Middle value of the spectral index distribution.
+- **Standard Deviation:** Measures the variation of spectral index values within each district.
 
-The external dataset repository provides access to the satellite imagery and other required geospatial data used throughout the analysis.
+<p align="center">
+  <img src="Figure/Screenshot 2026-12-15 090646.png" width="85%" alt="Zonal statistics map of Banyuwangi" />
+</p>
 
-**External Data Repository:** [Insert Google Drive Link Here]
+<p align="center">
+  <em>Figure 8. Zonal statistics spatial distribution across the study area.</em>
+</p>
+
+
 
 ---
 
