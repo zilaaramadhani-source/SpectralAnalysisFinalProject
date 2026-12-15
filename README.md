@@ -182,7 +182,7 @@ $$
 NDCI is used to investigate chlorophyll-related characteristics, particularly in aquatic environments.
 
 $$
-\mathrm{NDCI}=\frac{B05-B04}{B05+B04}
+\mathrm{NDCIproxy}=\frac{B04-B11}{B04+B11}
 $$
 
 <p align="center">
